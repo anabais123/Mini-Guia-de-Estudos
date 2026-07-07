@@ -85,7 +85,7 @@ Incursion,Incursão,Termo usado para descrever movimentações em territórios d
 4. **Interpretação:**  Por que os pesquisadores retocaram os sons das plantas nos arquivos de áudio?  
 5. **Modal:**  Como se diz "Nós não devemos fumar" em francês?
 
-##### **Chave de Resposta**
+##### **Respostas**
 
 1. *suis / ai*  
 2. *égyptienne / nouvelle*  
@@ -95,5 +95,13 @@ Incursion,Incursão,Termo usado para descrever movimentações em territórios d
 
 #### **5\. Prompts Reutilizáveis para Estudo**
 
-**A. Revisão de Gramática:**"Atue como tutor de francês A1. Gere 5 frases curtas usando os verbos être, avoir e um verbo modal (devoir, pouvoir ou vouloir), deixando o espaço em branco para eu conjugar no presente."**B. Treino de Tradução (FR-EN):**"Traduza o seguinte trecho sobre a descoberta no Egito do francês para o inglês, focando em manter os termos técnicos de arqueologia: Inserir Texto."**C. Quiz de Interpretação:**"Com base no tema 'Le bruit des plantes', crie 3 perguntas de múltipla escolha em francês para testar minha compreensão sobre o estresse vegetal."**D. Aplicação na Rotina (Trabalho/Academia):**"Crie 3 frases em francês nível A1 que eu possa usar para descrever minha rotina de trabalho das 9h às 16h e meu treino às 17h, utilizando o verbo 'aller' no presente."**E. Prática de Negação:**"Reescreva estas 5 frases afirmativas Inserir Frases na forma negativa, garantindo a posição correta do 'ne... pas' com verbos modais e futuro próximo."
+**A. Revisão de Gramática:**"Atue como tutor de francês A1. Gere 5 frases curtas usando os verbos être, avoir e um verbo modal (devoir, pouvoir ou vouloir), deixando o espaço em branco para eu conjugar no presente.
+
+"**B. Treino de Tradução (FR-EN):**"Traduza o seguinte trecho sobre a descoberta no Egito do francês para o inglês, focando em manter os termos técnicos de arqueologia: Inserir Texto.
+
+"**C. Quiz de Interpretação:**"Com base no tema 'Le bruit des plantes', crie 3 perguntas de múltipla escolha em francês para testar minha compreensão sobre o estresse vegetal.
+
+"**D. Aplicação na Rotina (Trabalho/Academia):**"Crie 3 frases em francês nível A1 que eu possa usar para descrever minha rotina de trabalho das 9h às 16h e meu treino às 17h, utilizando o verbo 'aller' no presente.
+
+"**E. Prática de Negação:**"Reescreva estas 5 frases afirmativas Inserir Frases na forma negativa, garantindo a posição correta do 'ne... pas' com verbos modais e futuro próximo."
 
